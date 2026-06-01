@@ -1,0 +1,33 @@
+# Keil / MDK build outputs
+MDK-ARM/RoatF407vg/
+MDK-ARM/*.lst
+MDK-ARM/*.map
+MDK-ARM/*.lnp
+MDK-ARM/*.bak
+MDK-ARM/*.dep
+MDK-ARM/*.iex
+MDK-ARM/*.htm
+MDK-ARM/*.log
+MDK-ARM/JLinkLog.txt
+MDK-ARM/.vscode/*.log
+MDK-ARM/.vscode/*.log.lock
+
+# User-local Keil state
+MDK-ARM/*.uvguix.*
+
+# Common generated binaries
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.lst
+*.map
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+*.swp
+*~
